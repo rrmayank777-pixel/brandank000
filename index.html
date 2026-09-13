@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <meta name="description" content="BRANDANK — Graphic Designer Portfolio by Mayank. 1+ Year of Graphic Design Experience crafting logos, branding, posters, and social media creatives.">
+  <title>BRANDANK — Graphic Designer | Mayank</title>
+  
+  <!-- Favicon using official BRANDANK Logo -->
+  <link rel="icon" type="image/png" href="assets/brandank_logo.png">
+  <link rel="apple-touch-icon" href="assets/brandank_logo.png">
+  
+  <!-- Google Fonts: Syne, Oswald, Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Preloader Screen -->
+  <div id="loader" class="loader-container" aria-live="polite">
+    <div class="loader-content">
+      <div class="loader-glow"></div>
+      <img src="assets/brandank_logo.png" alt="BRANDANK" class="loader-logo">
+      <div class="loader-progress-track">
+        <div id="loader-bar" class="loader-progress-bar"></div>
+      </div>
+      <div class="loader-stats">
+        <span class="loader-label">LOADING BRANDANK</span>
+        <span id="loader-percent" class="loader-percent">0%</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Fullscreen Fixed Canvas for Background Scroll Animation -->
+  <canvas id="canvas" class="animation-canvas"></canvas>
+
+  <!-- Ambient Vignette Overlay -->
+  <div class="ambient-overlay"></div>
+
+  <!-- Main Website Content -->
+  <div class="site-wrapper">
+    
+    <!-- Header / Navigation Bar -->
+    <header class="header">
+      <div class="header-inner">
+        <a href="#" class="brand-link" aria-label="BRANDANK Home">
+          <img src="assets/brandank_logo.png" alt="BRANDANK Logo" class="nav-brand-logo">
+          <span class="brand-text">BRANDANK</span>
+        </a>
+        
+        <nav class="nav-pill" aria-label="Main Navigation">
+          <a href="#about" class="nav-link active">About</a>
+          <a href="#services" class="nav-link">Services</a>
+          <a href="#work" class="nav-link">Work</a>
+          <a href="#testimonials" class="nav-link">Testimonials</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+        
+        <a href="https://wa.me/917210314539?text=Hi%20Mayank%2C%20I%E2%80%99m%20interested%20in%20starting%20a%20graphic%20design%20project%20with%20Brandank." target="_blank" rel="noopener noreferrer" class="btn-primary" aria-label="Start a Project on WhatsApp">
+          <span>Start a Project</span>
+          <span class="btn-icon">↗</span>
+        </a>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+      <div class="hero-bg-text-wrapper">
+        <span class="hero-pretitle">Graphic Designer — Mayank</span>
+        <h1 class="hero-title">BRANDANK</h1>
+      </div>
+
+      <div class="hero-content-grid">
+        <!-- Left Column: Copy & CTAs -->
+        <div class="hero-left">
+          <div class="badge-trust">
+            <span class="star-icon">✦</span>
+            <span>1+ Year Experience</span>
+          </div>
+          <h2 class="hero-tagline">Visual designs that turn brands into market leaders</h2>
+          <p class="hero-intro-text">
+            I'm Mayank — a creative graphic designer crafting modern visual identities, logos, social media creatives, posters, and marketing designs that capture attention.
+          </p>
+          <div class="hero-actions">
+            <a href="https://wa.me/917210314539?text=Hi%20Mayank%2C%20I%E2%80%99m%20interested%20in%20starting%20a%20graphic%20design%20project%20with%20Brandank." target="_blank" rel="noopener noreferrer" class="btn-primary" aria-label="Start a Project on WhatsApp">
+              <span>Start a Project</span>
+              <span class="btn-icon">↗</span>
+            </a>
+            <a href="#work" class="btn-secondary">
+              <span>View My Work</span>
+              <span class="arrow-down">↘</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Column: Client Satisfaction Glassmorphism Card -->
+        <div class="hero-right">
+          <div class="satisfaction-card">
+            <div class="card-avatar-row">
+              <img src="assets/avatar_stack.png" alt="Happy Clients" class="avatar-stack-img">
+            </div>
+            <p class="satisfaction-text">
+              <strong>100%</strong> Dedicated To Creative Excellence — Visuals Tailored For Your Brand.
+            </p>
+            <div class="card-tags">
+              <span class="card-tag">Free Consultation</span>
+              <span class="card-tag">24h Response</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Marquee Ticker Section -->
+    <section class="ticker-section" aria-label="Brand Highlights">
+      <div class="ticker-track">
+        <div class="ticker-content">
+          <span>1+ YEAR EXPERIENCE</span>
+          <span class="star">✦</span>
+          <span>BRAND IDENTITY</span>
+          <span class="star">✦</span>
+          <span>LOGO DESIGN</span>
+          <span class="star">✦</span>
+          <span>SOCIAL MEDIA CREATIVES</span>
+          <span class="star">✦</span>
+          <span>POSTER DESIGN</span>
+          <span class="star">✦</span>
+          <span>1+ YEAR EXPERIENCE</span>
+          <span class="star">✦</span>
+          <span>BRAND IDENTITY</span>
+          <span class="star">✦</span>
+          <span>LOGO DESIGN</span>
+          <span class="star">✦</span>
+          <span>SOCIAL MEDIA CREATIVES</span>
+          <span class="star">✦</span>
+          <span>POSTER DESIGN</span>
+          <span class="star">✦</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+      <div class="section-tag">
+        <span class="star-icon">✦</span>
+        <span>About Me</span>
+      </div>
+      <div class="about-content">
+        <p class="about-statement">
+          Hey there, I'm Mayank — a graphic designer and visual artist behind BRANDANK. With 1+ year of graphic design experience, I focus on creating clean, creative, modern, and professional visual designs. I bridge the gap between creative visual aesthetics and strategic brand identity, crafting logos, posters, social media creatives, and marketing designs that make businesses dominate their niche.
+        </p>
+        <div class="about-pills">
+          <span class="about-pill">Logo Design</span>
+          <span class="about-pill">Branding</span>
+          <span class="about-pill">Visual Identity</span>
+          <span class="about-pill">Social Media Design</span>
+          <span class="about-pill">Poster Design</span>
+          <span class="about-pill">Marketing Creatives</span>
+        </div>
+        <div class="about-actions">
+          <a href="https://wa.me/917210314539?text=Hi%20Mayank%2C%20I%E2%80%99m%20interested%20in%20starting%20a%20graphic%20design%20project%20with%20Brandank." target="_blank" rel="noopener noreferrer" class="btn-primary" aria-label="Start a Project on WhatsApp">
+            <span>Start a Project</span>
+            <span class="btn-icon">↗</span>
+          </a>
+          <a href="#work" class="btn-secondary">
+            <span>View My Work</span>
+            <span class="arrow-down">↘</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section" id="services">
+      <div class="services-header">
+        <div class="section-tag">
+          <span class="star-icon">✦</span>
+          <span>Services</span>
+        </div>
+        <h2 class="section-main-title">Creative Services That Elevate Your Brand</h2>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon-box">✦</div>
+          <h3 class="service-title">Graphic Design</h3>
+          <p class="service-desc">
+            Creative and professional visual designs for brands and businesses seeking standout aesthetics.
+          </p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon-box">✦</div>
+          <h3 class="service-title">Brand Identity</h3>
+          <p class="service-desc">
+            Logo design, visual identity guidelines, color palettes, and consistent brand systems that build trust.
+          </p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon-box">✦</div>
+          <h3 class="service-title">Social Media Design</h3>
+          <p class="service-desc">
+            Modern social media posts, promotional creatives, story sets, and campaign visuals that drive engagement.
+          </p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon-box">✦</div>
+          <h3 class="service-title">Poster & Marketing Design</h3>
+          <p class="service-desc">
+            Eye-catching posters, advertisements, promotional graphics, and marketing materials tailored to convert.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills-section" id="skills">
+      <div class="skills-header">
+        <div class="section-tag">
+          <span class="star-icon">✦</span>
+          <span>Core Expertise</span>
+        </div>
+        <h2 class="section-main-title">Design Skills & Creative Toolkit</h2>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-item"><span class="skill-dot"></span>Graphic Design</div>
+        <div class="skill-item"><span class="skill-dot"></span>Branding</div>
+        <div class="skill-item"><span class="skill-dot"></span>Logo Design</div>
+        <div class="skill-item"><span class="skill-dot"></span>Visual Identity</div>
+        <div class="skill-item"><span class="skill-dot"></span>Social Media Design</div>
+        <div class="skill-item"><span class="skill-dot"></span>Poster Design</div>
+        <div class="skill-item"><span class="skill-dot"></span>Adobe Photoshop</div>
+        <div class="skill-item"><span class="skill-dot"></span>Adobe Illustrator</div>
+        <div class="skill-item"><span class="skill-dot"></span>Canva</div>
+        <div class="skill-item"><span class="skill-dot"></span>Figma</div>
+        <div class="skill-item"><span class="skill-dot"></span>Adobe Express</div>
+      </div>
+    </section>
+
+    <!-- Client Logos Strip -->
+    <section class="clients-section" aria-label="Trusted Brands">
+      <div class="clients-row">
+        <div class="client-logo-item"><img src="assets/logo_blistex.png" alt="Blistex"></div>
+        <div class="client-logo-item"><img src="assets/logo_dixie.png" alt="Dixie Downs"></div>
+        <div class="client-logo-item"><img src="assets/logo_rogue.png" alt="Rogue Design"></div>
+        <div class="client-logo-item"><img src="assets/logo_perfect.png" alt="Perfect"></div>
+        <div class="client-logo-item"><img src="assets/logo_cdpet.png" alt="CD.PET"></div>
+        <div class="client-logo-item"><img src="assets/logo_trava.png" alt="Trava"></div>
+      </div>
+    </section>
+
+    <!-- Selected Work / Projects Section -->
+    <section class="projects-section" id="work">
+      <div class="projects-header">
+        <div class="section-tag">
+          <span class="star-icon">✦</span>
+          <span>Selected Work</span>
+        </div>
+        <h2 class="section-main-title">Graphic Design Projects That Deliver Results</h2>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 1: Brand Identity & Guidelines -->
+        <article class="project-card">
+          <div class="project-media-wrapper">
+            <span class="project-watermark">Brand</span>
+            <img src="assets/project_lawyer.png" alt="Alexander Legal Brand Identity Mockup" class="project-img">
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">Alexander Legal Brand Identity & Guidelines</h3>
+            <p class="project-desc">Complete corporate brand identity, typography system, and professional visual guidelines.</p>
+            <span class="project-pill">Branding</span>
+          </div>
+        </article>
+
+        <!-- Project 2: Social Media Campaign -->
+        <article class="project-card project-card-offset">
+          <div class="project-media-wrapper">
+            <span class="project-watermark">Social</span>
+            <img src="assets/project_trava.png" alt="Trava Product Social Campaign Mockup" class="project-img">
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">Trava Product Social Media Campaign</h3>
+            <p class="project-desc">High-engagement social media promotional creatives, mobile banners, and campaign visuals.</p>
+            <span class="project-pill">Social Media Design</span>
+          </div>
+        </article>
+
+        <!-- Project 3: Marketing Poster & Collateral -->
+        <article class="project-card">
+          <div class="project-media-wrapper">
+            <span class="project-watermark">Posters</span>
+            <img src="assets/project_agency.png" alt="Clix Marketing Agency Posters Mockup" class="project-img">
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">Clix Agency Promotional Posters & Creatives</h3>
+            <p class="project-desc">Bold advertising posters, promotional graphics, and marketing materials designed for impact.</p>
+            <span class="project-pill">Poster Design</span>
+          </div>
+        </article>
+
+        <!-- Project 4: Logo Design Suite -->
+        <article class="project-card project-card-offset">
+          <div class="project-media-wrapper">
+            <span class="project-watermark">Logo</span>
+            <img src="assets/project_robert.png" alt="Robert Corporate Logo Suite Mockup" class="project-img">
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">Robert Corporate Logo Suite & Visuals</h3>
+            <p class="project-desc">Modern minimalist logo design, icon set, and comprehensive visual identity system.</p>
+            <span class="project-pill">Logo Design</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+      <div class="contact-container">
+        <div class="section-tag">
+          <span class="star-icon">✦</span>
+          <span>Contact Mayank</span>
+        </div>
+        <h2 class="contact-title">Let's Create Exceptional Visuals Together</h2>
+        <p class="contact-subtitle">
+          Open for Graphic Design Projects, Branding, Social Media Design & Creative Collaborations.
+        </p>
+
+        <form class="contact-form" onsubmit="event.preventDefault(); window.open('https://wa.me/917210314539?text=Hi%20Mayank%2C%20I%E2%80%99m%20interested%20in%20starting%20a%20graphic%20design%20project%20with%20Brandank.', '_blank');">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" placeholder="Mayank" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" placeholder="name@example.com" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="service">Service Needed</label>
+            <select id="service" required>
+              <option value="Branding">Branding & Visual Identity</option>
+              <option value="Logo Design">Logo Design</option>
+              <option value="Social Media Design">Social Media Design</option>
+              <option value="Poster Design">Poster & Marketing Design</option>
+              <option value="Other">Creative Collaboration</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Project Details</label>
+            <textarea id="message" rows="4" placeholder="Tell me about your brand, vision, and project goals..." required></textarea>
+          </div>
+          <button type="submit" class="btn-primary form-submit-btn">
+            <span>Send Message</span>
+            <span class="btn-icon">↗</span>
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Testimonials Section (Directly Above Footer) -->
+    <section class="testimonials-section" id="testimonials">
+      <div class="testimonials-header">
+        <div class="section-tag">
+          <span class="star-icon">✦</span>
+          <span>Client Reviews</span>
+        </div>
+        <h2 class="section-main-title">Client Testimonials</h2>
+      </div>
+
+      <div class="testimonials-grid">
+        <!-- Testimonial 1 -->
+        <div class="testimonial-card">
+          <div class="testimonial-stars" aria-label="5 stars">★★★★★</div>
+          <p class="testimonial-quote">
+            "Mayank completely transformed our brand's visual identity. The logo design and social media graphics exceeded all our expectations. Creative, fast, and remarkably professional!"
+          </p>
+          <div class="testimonial-author">
+            <div class="author-avatar">AM</div>
+            <div class="author-info">
+              <h4 class="author-name">Alex M.</h4>
+              <span class="author-role">Client • Brand Identity Project</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 2 -->
+        <div class="testimonial-card">
+          <div class="testimonial-stars" aria-label="5 stars">★★★★★</div>
+          <p class="testimonial-quote">
+            "Brandank delivered exceptional poster designs and promotional creatives for our campaign launch. The visual quality was modern, vibrant, and delivered right on time. Highly recommended!"
+          </p>
+          <div class="testimonial-author">
+            <div class="author-avatar">SJ</div>
+            <div class="author-info">
+              <h4 class="author-name">Sarah J.</h4>
+              <span class="author-role">Client • Social Media & Poster Design</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 3 -->
+        <div class="testimonial-card">
+          <div class="testimonial-stars" aria-label="5 stars">★★★★★</div>
+          <p class="testimonial-quote">
+            "Working with Mayank was a seamless experience. His sharp eye for typography, color balance, and clean visual design gave our brand a true professional edge. Outstanding work!"
+          </p>
+          <div class="testimonial-author">
+            <div class="author-avatar">RC</div>
+            <div class="author-info">
+              <h4 class="author-name">Robert C.</h4>
+              <span class="author-role">Client • Logo Suite & Visuals</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="footer-section">
+      <div class="footer-inner">
+        <div class="footer-top-row">
+          <div class="footer-top-brand">
+            <a href="#" class="brand-link">
+              <img src="assets/brandank_logo.png" alt="BRANDANK" class="footer-brand-logo">
+              <span class="footer-brand-title">BRANDANK</span>
+            </a>
+            <p class="footer-tagline">
+              Graphic Designer — Mayank • 1+ Year of Graphic Design Experience
+            </p>
+          </div>
+
+          <!-- Social Media Icons: Instagram & Facebook -->
+          <div class="footer-social-wrapper" aria-label="Social Media Links">
+            <span class="social-label">Follow Brandank:</span>
+            <div class="social-icons-group">
+              <!-- Instagram Icon -->
+              <a href="https://www.instagram.com/brand.ank.gd/" target="_blank" rel="noopener noreferrer" class="social-icon-btn instagram-btn" aria-label="Instagram @brand.ank.gd" title="Instagram @brand.ank.gd">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                  <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                </svg>
+              </a>
+
+              <!-- Facebook Icon -->
+              <a href="https://www.facebook.com/brand.ank.gd" target="_blank" rel="noopener noreferrer" class="social-icon-btn facebook-btn" aria-label="Facebook @brand.ank.gd" title="Facebook @brand.ank.gd">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                  <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <h2 class="footer-statement">I strive to pay attention to the smallest details</h2>
+
+        <div class="footer-bottom-row">
+          <p class="footer-copy">© 2026 BRANDANK by Mayank. All Rights Reserved.</p>
+          <div class="footer-links">
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#work">Work</a>
+            <a href="#testimonials">Testimonials</a>
+            <a href="#contact">Contact</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Scripts: Local Lenis + Smooth Engine -->
+  <script src="lenis.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
