@@ -3,38 +3,80 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
-  <meta name="description" content="BRANDANK — Graphic Designer Portfolio by Mayank. 2+ Years of Graphic Design Experience crafting logos, branding, posters, and social media creatives.">
-  <title>BRANDANK — Graphic Designer | Mayank</title>
+  <meta name="description" content="Brandank Studio (Brandank Design & AI Studio) by Mayank — 2+ years of experience and 100+ completed projects in logos, brand identity, packaging, posters, and social media creatives.">
+  <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://brandank.vercel.app/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://brandank.vercel.app/">
+  <meta property="og:title" content="Brandank Studio — Mayank | Brand Identity & Visual Design">
+  <meta property="og:description" content="Independent visual design, brand identity, and AI studio founded by Mayank. 2+ years of experience and 100+ completed projects.">
+  <meta property="og:image" content="https://brandank.vercel.app/assets/brandank_logo.png">
+  <title>BRANDANK — Graphic Designer | Mayank</title>
+
+  <!-- Structured Data (JSON-LD) for Google Entity & AI Overview -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "Brandank Studio",
-    "alternateName": ["BRANDANK", "Brandank Design & AI Studio"],
-    "url": "https://brandank.vercel.app/",
-    "founder": {
-      "@type": "Person",
-      "name": "Mayank"
-    },
-    "sameAs": [
-      "https://www.instagram.com/brand.ank.gd/",
-      "https://www.facebook.com/brand.ank.gd",
-      "https://www.behance.net/brandank"
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://brandank.vercel.app/#organization",
+        "name": "Brandank Studio",
+        "alternateName": ["BRANDANK", "Brandank Design & AI Studio"],
+        "url": "https://brandank.vercel.app/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://brandank.vercel.app/assets/brandank_logo.png"
+        },
+        "founder": {
+          "@type": "Person",
+          "@id": "https://brandank.vercel.app/#founder",
+          "name": "Mayank"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Delhi",
+          "addressCountry": "IN"
+        },
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+91-7210314539",
+          "contactType": "customer service",
+          "url": "https://wa.me/917210314539"
+        },
+        "sameAs": [
+          "https://www.instagram.com/brand.ank.gd/",
+          "https://www.facebook.com/brand.ank.gd",
+          "https://www.behance.net/brandank",
+          "https://github.com/rrmayank777-pixel"
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://brandank.vercel.app/#founder",
+        "name": "Mayank",
+        "jobTitle": "Founder & Visual Designer",
+        "worksFor": {
+          "@id": "https://brandank.vercel.app/#organization"
+        },
+        "sameAs": [
+          "https://www.instagram.com/brand.ank.gd/",
+          "https://www.behance.net/brandank"
+        ]
+      }
     ]
   }
   </script>
 
   <!-- Favicon using official BRANDANK Logo -->
-  <!-- Favicon using official BRANDANK Logo -->
   <link rel="icon" type="image/png" href="assets/brandank_logo.png">
   <link rel="apple-touch-icon" href="assets/brandank_logo.png">
-  
+
   <!-- Google Fonts: Syne, Oswald, Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
-  
+
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -61,7 +103,7 @@
 
   <!-- Main Website Content -->
   <div class="site-wrapper">
-    
+
     <!-- Header / Navigation Bar -->
     <header class="header">
       <div class="header-inner">
@@ -69,7 +111,7 @@
           <img src="assets/brandank_logo.png" alt="BRANDANK Logo" class="nav-brand-logo">
           <span class="brand-text">BRANDANK</span>
         </a>
-        
+
         <nav class="nav-pill" aria-label="Main Navigation">
           <a href="#about" class="nav-link active">About</a>
           <a href="#services" class="nav-link">Services</a>
@@ -77,7 +119,7 @@
           <a href="#testimonials" class="nav-link">Testimonials</a>
           <a href="#contact" class="nav-link">Contact</a>
         </nav>
-        
+
         <a href="https://wa.me/917210314539?text=Hi%20Mayank%2C%20I%E2%80%99m%20interested%20in%20starting%20a%20graphic%20design%20project%20with%20Brandank." target="_blank" rel="noopener noreferrer" class="btn-primary" aria-label="Start a Project on WhatsApp">
           <span>Start a Project</span>
           <span class="btn-icon">↗</span>
@@ -88,7 +130,7 @@
     <!-- Hero Section -->
     <section class="hero-section" id="hero">
       <div class="hero-bg-text-wrapper">
-        <span class="hero-pretitle">Graphic Designer — Mayank</span>
+        <span class="hero-pretitle">Brandank Studio — Mayank</span>
         <h1 class="hero-title">BRANDANK</h1>
       </div>
 
@@ -97,11 +139,11 @@
         <div class="hero-left">
           <div class="badge-trust">
             <span class="star-icon">✦</span>
-            <span>1+ Year Experience</span>
+            <span>2+ Years • 100+ Projects</span>
           </div>
           <h2 class="hero-tagline">Visual designs that turn brands into market leaders</h2>
           <p class="hero-intro-text">
-            I'm Mayank — a creative graphic designer crafting modern visual identities, logos, social media creatives, posters, and marketing designs that capture attention.
+            I'm Mayank — founder of Brandank Studio (Brandank Design &amp; AI Studio), crafting modern visual identities, logos, social media creatives, posters, and marketing designs that capture attention.
           </p>
           <div class="hero-actions">
             <a href="https://wa.me/917210314539?text=Hi%20Mayank%2C%20I%E2%80%99m%20interested%20in%20starting%20a%20graphic%20design%20project%20with%20Brandank." target="_blank" rel="noopener noreferrer" class="btn-primary" aria-label="Start a Project on WhatsApp">
@@ -122,7 +164,7 @@
               <img src="assets/avatar_stack.png" alt="Happy Clients" class="avatar-stack-img">
             </div>
             <p class="satisfaction-text">
-              <strong>100%</strong> Dedicated To Creative Excellence — Visuals Tailored For Your Brand.
+              <strong>100+</strong> Completed Projects — Visuals Tailored For Your Brand.
             </p>
             <div class="card-tags">
               <span class="card-tag">Free Consultation</span>
@@ -137,7 +179,9 @@
     <section class="ticker-section" aria-label="Brand Highlights">
       <div class="ticker-track">
         <div class="ticker-content">
-          <span>1+ YEAR EXPERIENCE</span>
+          <span>2+ YEARS EXPERIENCE</span>
+          <span class="star">✦</span>
+          <span>100+ PROJECTS</span>
           <span class="star">✦</span>
           <span>BRAND IDENTITY</span>
           <span class="star">✦</span>
@@ -147,7 +191,9 @@
           <span class="star">✦</span>
           <span>POSTER DESIGN</span>
           <span class="star">✦</span>
-          <span>1+ YEAR EXPERIENCE</span>
+          <span>2+ YEARS EXPERIENCE</span>
+          <span class="star">✦</span>
+          <span>100+ PROJECTS</span>
           <span class="star">✦</span>
           <span>BRAND IDENTITY</span>
           <span class="star">✦</span>
@@ -169,7 +215,7 @@
       </div>
       <div class="about-content">
         <p class="about-statement">
-          Hey there, I'm Mayank — a graphic designer and visual artist behind BRANDANK. With 1+ year of graphic design experience, I focus on creating clean, creative, modern, and professional visual designs. I bridge the gap between creative visual aesthetics and strategic brand identity, crafting logos, posters, social media creatives, and marketing designs that make businesses dominate their niche.
+          Hey there, I'm Mayank — founder of Brandank Studio (Brandank Design &amp; AI Studio). With 2+ years of experience and 100+ completed projects, I focus on creating clean, creative, modern, and professional visual designs. I bridge the gap between creative visual aesthetics and strategic brand identity, crafting logos, posters, social media creatives, and marketing designs—including concepts and work connected to Belont, LOMAR, Synapse AI, ATVAYA, and Desi Touch.
         </p>
         <div class="about-pills">
           <span class="about-pill">Logo Design</span>
@@ -229,7 +275,7 @@
 
         <div class="service-card">
           <div class="service-icon-box">✦</div>
-          <h3 class="service-title">Poster & Marketing Design</h3>
+          <h3 class="service-title">Poster &amp; Marketing Design</h3>
           <p class="service-desc">
             Eye-catching posters, advertisements, promotional graphics, and marketing materials tailored to convert.
           </p>
@@ -244,7 +290,7 @@
           <span class="star-icon">✦</span>
           <span>Core Expertise</span>
         </div>
-        <h2 class="section-main-title">Design Skills & Creative Toolkit</h2>
+        <h2 class="section-main-title">Design Skills &amp; Creative Toolkit</h2>
       </div>
 
       <div class="skills-grid">
@@ -292,7 +338,7 @@
             <img src="assets/project_lawyer.png" alt="Alexander Legal Brand Identity Mockup" class="project-img">
           </div>
           <div class="project-info">
-            <h3 class="project-title">Alexander Legal Brand Identity & Guidelines</h3>
+            <h3 class="project-title">Alexander Legal Brand Identity &amp; Guidelines</h3>
             <p class="project-desc">Complete corporate brand identity, typography system, and professional visual guidelines.</p>
             <span class="project-pill">Branding</span>
           </div>
@@ -318,7 +364,7 @@
             <img src="assets/project_agency.png" alt="Clix Marketing Agency Posters Mockup" class="project-img">
           </div>
           <div class="project-info">
-            <h3 class="project-title">Clix Agency Promotional Posters & Creatives</h3>
+            <h3 class="project-title">Clix Agency Promotional Posters &amp; Creatives</h3>
             <p class="project-desc">Bold advertising posters, promotional graphics, and marketing materials designed for impact.</p>
             <span class="project-pill">Poster Design</span>
           </div>
@@ -331,7 +377,7 @@
             <img src="assets/project_robert.png" alt="Robert Corporate Logo Suite Mockup" class="project-img">
           </div>
           <div class="project-info">
-            <h3 class="project-title">Robert Corporate Logo Suite & Visuals</h3>
+            <h3 class="project-title">Robert Corporate Logo Suite &amp; Visuals</h3>
             <p class="project-desc">Modern minimalist logo design, icon set, and comprehensive visual identity system.</p>
             <span class="project-pill">Logo Design</span>
           </div>
@@ -348,7 +394,7 @@
         </div>
         <h2 class="contact-title">Let's Create Exceptional Visuals Together</h2>
         <p class="contact-subtitle">
-          Open for Graphic Design Projects, Branding, Social Media Design & Creative Collaborations.
+          Open for Graphic Design Projects, Branding, Social Media Design &amp; Creative Collaborations.
         </p>
 
         <form class="contact-form" onsubmit="event.preventDefault(); window.open('https://wa.me/917210314539?text=Hi%20Mayank%2C%20I%E2%80%99m%20interested%20in%20starting%20a%20graphic%20design%20project%20with%20Brandank.', '_blank');">
@@ -365,10 +411,10 @@
           <div class="form-group">
             <label for="service">Service Needed</label>
             <select id="service" required>
-              <option value="Branding">Branding & Visual Identity</option>
+              <option value="Branding">Branding &amp; Visual Identity</option>
               <option value="Logo Design">Logo Design</option>
               <option value="Social Media Design">Social Media Design</option>
-              <option value="Poster Design">Poster & Marketing Design</option>
+              <option value="Poster Design">Poster &amp; Marketing Design</option>
               <option value="Other">Creative Collaboration</option>
             </select>
           </div>
@@ -420,7 +466,7 @@
             <div class="author-avatar">SJ</div>
             <div class="author-info">
               <h4 class="author-name">Sarah J.</h4>
-              <span class="author-role">Client • Social Media & Poster Design</span>
+              <span class="author-role">Client • Social Media &amp; Poster Design</span>
             </div>
           </div>
         </div>
@@ -435,7 +481,7 @@
             <div class="author-avatar">RC</div>
             <div class="author-info">
               <h4 class="author-name">Robert C.</h4>
-              <span class="author-role">Client • Logo Suite & Visuals</span>
+              <span class="author-role">Client • Logo Suite &amp; Visuals</span>
             </div>
           </div>
         </div>
@@ -452,7 +498,7 @@
               <span class="footer-brand-title">BRANDANK</span>
             </a>
             <p class="footer-tagline">
-              Graphic Designer — Mayank • 1+ Year of Graphic Design Experience
+              Brandank Studio — Mayank • 2+ Years Experience &amp; 100+ Projects
             </p>
           </div>
 
